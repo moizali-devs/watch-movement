@@ -1,0 +1,5 @@
+# engraved on the watch line by line, so its line breaks are part of the picture
+src/escapement.js
+dist/
+package-lock.json
+public/

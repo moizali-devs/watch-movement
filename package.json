@@ -1,0 +1,35 @@
+{
+  "name": "watch-movement",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A mechanical watch that comes apart, stops and starts again as you scroll. Three.js, with every part generated in code.",
+  "author": "Moiz Ali",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5193 --strictPort",
+    "check": "node tools/check.mjs",
+    "contrast": "node tools/contrast.mjs",
+    "perf": "node tools/perf.mjs",
+    "stills": "node tools/stills.mjs",
+    "media": "node tools/media.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.0",
+    "@fontsource/marcellus": "^6.0.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "printWidth": 120
+  }
+}

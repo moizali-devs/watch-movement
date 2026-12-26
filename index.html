@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Moiz Ali, AI &amp; Automation Engineer. If it removes a manual step from something that matters, I build it."
+    />
+    <meta name="theme-color" content="#dfe3e6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Moiz Ali, AI &amp; Automation Engineer" />
+    <meta property="og:description" content="A mechanical watch that comes apart as you scroll." />
+    <!-- social networks need a full https:// address here once the page has a domain -->
+    <meta property="og:image" content="/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A steel watch with a ruby in its open balance, beside the words Moiz Ali" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Moiz Ali, AI &amp; Automation Engineer</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23cfd4d8'/><circle cx='16' cy='16' r='6' fill='%23b40a20'/></svg>"
+    />
+    <script>
+      try {
+        if (
+          !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+          window.WebGL2RenderingContext &&
+          !/[?&](still|nogl)/.test(location.search)
+        )
+          document.documentElement.classList.add('live');
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#contact">Skip to contact</a>
+    <canvas id="stage" aria-hidden="true"></canvas>
+    <main>
+      <section class="beat" data-beat="hero">
+        <h1>Moiz Ali</h1>
+        <p class="role">AI &amp; Automation Engineer</p>
+        <p>If it removes a manual step from something that matters, I build it.</p>
+      </section>
+      <section class="beat" data-beat="platform">
+        <h2>It runs without anyone touching it</h2>
+        <p>Client replies and bookings move through n8n workflows that I own, document and watch.</p>
+        <p class="fact">136 live workflows, counted November 2026</p>
+      </section>
+      <section class="beat" data-beat="june">
+        <p class="when">June 2026</p>
+        <h2 class="num">29,184</h2>
+        <p>companies in Databank. One line on the ring is 2,000.</p>
+      </section>
+      <section class="beat" data-beat="november">
+        <p class="when">November 2026</p>
+        <h2 class="num">393,836</h2>
+        <p>companies, in one database the team can search without SQL.</p>
+      </section>
+      <section class="beat" data-beat="outage">
+        <h2>Then one file stopped everything</h2>
+        <p>
+          A 19 GB file took the system down on 15 October 2026. I found the cause and replayed the missed replies. The
+          repeat on 20 November lasted about 11 minutes.
+        </p>
+        <p class="fact">Down for 2h45m, the lit part of the dial</p>
+      </section>
+      <section class="beat" data-beat="net">
+        <h2>Three tries to start again</h2>
+        <p>Now a failed reply is retried every 10 minutes, up to 3 times.</p>
+        <p class="fact">21 reply workflows covered</p>
+      </section>
+      <section class="beat" data-beat="devlens">
+        <h2>Ask the code where it lives</h2>
+        <p>DevLens is our team project, in progress. We ask a codebase a question and get the file and line.</p>
+        <p class="fact">What makes this watch tick? <span data-answer>src/escapement.js, line 15</span></p>
+      </section>
+      <section class="beat" data-beat="contact" id="contact">
+        <h2>A good time to talk</h2>
+        <p><span data-clock></span> Email me, or book a 30 minute call.</p>
+        <p class="links">
+          <a class="main" href="mailto:moizpriv47@gmail.com">moizpriv47@gmail.com</a
+          ><a href="https://calendly.com/moizpriv47/30min">Book a call</a
+          ><a href="https://www.linkedin.com/in/automoiz">LinkedIn</a
+          ><a href="https://github.com/moizali-devs">GitHub</a>
+        </p>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
